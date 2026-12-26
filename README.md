@@ -1,5 +1,9 @@
 # Lunar Surface Atlas
 
+## Disclaimer
+
+Note that this project has been wholly created by AI. AI can make mistakes, come to incorrect conclusions, have hallucinations, be poisoned with bad data, etc., and its results need human validation and verification. This platform is an experiment, and available for entertainment purposes only, and in no way claims to be accurate in its findings, uses, tests, evaluations, or in any other respect. Additionally, it may not be secure, and so should not be used to hold proprietary data. It may, perhaps, serve as a somewhat useful way to explore ideas, can be freely forked to create more useful platforms, etc. under the Apache 2.0 license.
+
 Serve the static files over HTTP from this directory.
 
 ```sh
@@ -70,3 +74,9 @@ Optional terrain shadows cover a local region and use the simplified astronomica
 With Node.js 20 or newer, run `node --test tests/navigation.test.mjs tests/terrain.test.mjs` from this directory. These checks cover distances, pole/seam crossings, saved-state validation, and overlapping elevation-tile borders.
 
 The browser regression is `tests/browser.cjs`. It requires the Playwright package and its Chromium browser, and a running atlas server. Set `ATLAS_BASE_URL` to that server's origin if it differs from http://127.0.0.1:8002/. A locally installed Playwright is used by default; `PLAYWRIGHT_MODULE` can point to an existing installation. Run `node tests/browser.cjs`. It checks WebGL shader errors, clusters, search, resources, measurements, surface movement, eye height, shadows, saved/shared state, and mobile overflow.
+
+## License
+
+Project contributions are licensed under the Apache License, Version 2.0 (SPDX: Apache-2.0). See [LICENSE](LICENSE) for the full terms.
+
+Third-party libraries, data, and imagery remain subject to their respective license terms and notices. See the source links and attributions in this README and the notices bundled with the relevant files.

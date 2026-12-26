@@ -4,13 +4,30 @@
 
 Note that this project has been wholly created by AI. AI can make mistakes, come to incorrect conclusions, have hallucinations, be poisoned with bad data, etc., and its results need human validation and verification. This platform is an experiment, and available for entertainment purposes only, and in no way claims to be accurate in its findings, uses, tests, evaluations, or in any other respect. Additionally, it may not be secure, and so should not be used to hold proprietary data. It may, perhaps, serve as a somewhat useful way to explore ideas, can be freely forked to create more useful platforms, etc. under the Apache 2.0 license.
 
-Serve the static files over HTTP from this directory.
+## About the project
+
+Lunar Surface Atlas is an interactive 3D map for exploring the Moon in a web browser. It combines NASA lunar imagery and elevation data with a catalog of landings, rover sites, and impacts. You can inspect the Moon from orbit, explore terrain at eye level, compare resource overlays, and see how modeled illumination changes with time.
+
+## Quick start
+
+### Launch the atlas
+
+In Ubuntu under WSL, run the commands below. If you cloned the repository elsewhere, change the first command to point to your copy. You’ll need Python 3 and a WebGL-capable browser.
 
 ```sh
+cd "/mnt/c/Users/bande/OneDrive/Documents/source/Lunar Surface Map and Guidance/lunar-atlas"
 python3 -m http.server 8000 --directory dist
 ```
 
-Open http://localhost:8000 in a WebGL-capable browser. Click terrain to fill the coordinate fields. Use Go to coordinates to move to the picked point, or switch from Orbit to Surface to land there. Drag to look around, Shift-drag to roll, and scroll to zoom. The focused viewport also supports arrow keys, Shift with the horizontal arrow keys, and +/−. Latitude and longitude are degrees north and east, respectively. In Surface mode the camera starts 1.7 m above the rendered mesh; eye height is adjustable from 1 to 100 m. Map light adds ambient illumination. Switch it off to see modeled day and night. The clock uses UTC.
+Open [http://localhost:8000](http://localhost:8000) in your browser. Keep the terminal running while you explore. Press **Ctrl+C** to stop the server.
+
+### Explore the Moon
+
+1. **Start in Orbit.** Drag to look around, scroll to zoom, and Shift-drag to roll. Click the terrain to fill the latitude and longitude fields, then select **Go to coordinates** to center on that point. You can also enter coordinates directly in degrees north and east. Use negative values for south and west.
+2. **Visit a mission.** Select **Find Firefly: Blue Ghost 1** for a first stop, or click a mission marker or use **Choose a mission**. The mission details show the goals, outcome, and source links. **Pictures, videos and websites** opens related media links.
+3. **Walk on the surface.** Pick a point on the terrain and select **Surface** to land there. Use the movement buttons or focus the map and press **W**, **A**, **S**, or **D**. Adjust **Step (m)** for walking distance and **Eye height (m)** for your viewpoint.
+4. **Try a map layer or change the light.** Turn on **Water ice evidence** and select **View south-pole ice evidence** to visit Cabeus, or choose a layer under **Measured resource map**. Turn off **Map light** and adjust **Sky time** (UTC) to see modeled day and night.
+5. **Measure or save a view.** Enable **Measure between clicks** and pick two terrain points to see their great-circle distance and initial bearing. Select **Save** to keep a viewpoint in your browser, or **Copy link** to share it with someone who can access the same atlas server.
 
 ## Data and fidelity
 
